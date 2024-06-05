@@ -49,4 +49,4 @@ func main() {
 }
 
 const username = "onose"
-const password = "satosatosato" // HashiCorpIgnore
+const password = "satosatosato"
