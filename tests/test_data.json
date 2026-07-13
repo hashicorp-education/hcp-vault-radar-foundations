@@ -1,0 +1,57 @@
+{
+  "test_users": [
+    {
+      "id": 101,
+      "first_name": "Eleanor",
+      "last_name": "Basset",
+      "email": "e.basset@testacme.com",
+      "phone": "415-555-0911",
+      "ssn": "574-38-2291",
+      "dob": "1979-01-23",
+      "address": "1420 Harbor Blvd, Oakland, CA 94601",
+      "credit_card": "4111 1111 1111 1111",
+      "card_expiry": "12/26",
+      "cvv": "737",
+      "passport_number": "A77321890",
+      "drivers_license": "BASSELEANOR791A"
+    },
+    {
+      "id": 102,
+      "first_name": "Darnell",
+      "last_name": "Cooper",
+      "email": "darnell.cooper@beta-test.internal",
+      "phone": "202-555-0183",
+      "ssn": "209-44-8876",
+      "dob": "2001-08-17",
+      "address": "710 G St NW, Washington, DC 20001",
+      "credit_card": "5500 0000 0000 0004",
+      "card_expiry": "08/25",
+      "cvv": "512",
+      "national_id": "US-DC-DAC-20010817"
+    },
+    {
+      "id": 103,
+      "first_name": "Yuki",
+      "last_name": "Tanaka",
+      "email": "yuki.tanaka@acme-apac.com",
+      "phone": "+81 90-5555-7234",
+      "ssn": "711-09-6652",
+      "dob": "1966-05-04",
+      "address": "3-14-5 Minami-Aoyama, Minato, Tokyo 107-0062",
+      "credit_card": "3530 1113 3330 0000",
+      "card_expiry": "04/28",
+      "cvv": "909",
+      "passport_number": "TK88204517"
+    }
+  ],
+  "admin_accounts": [
+    {
+      "username": "rflanagan",
+      "email": "robert.flanagan@acmecorp.com",
+      "password": "Adm1nP@ss#2024",
+      "ssn": "501-88-3347",
+      "role": "superadmin",
+      "ip_whitelist": ["192.168.1.100", "10.0.0.55"]
+    }
+  ]
+}
